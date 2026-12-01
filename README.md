@@ -94,4 +94,4 @@ An agent-side tracker remembers vehicles it has seen, keeps extrapolating them w
 
 ## Author and license
 
-Copyright (c) 2026 Odinpie. Released under the MIT License (see `LICENSE`); the copyright notice must be kept in copies and substantial portions of the code. If you use this work, please cite it using `CITATION.cff`.
+Copyright (c) 2026 Maliha Tabassum. Released under the MIT License (see `LICENSE`); the copyright notice must be kept in copies and substantial portions of the code. If you use this work, please cite it using `CITATION.cff`.

@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "Epistemic uncertainty of PPO ensembles in occluded highway merging: a validity study"
 requires-python = ">=3.10"
 license = {text = "MIT"}
-authors = [{name = "Odinpie"}]
+authors = [{name = "Maliha Tabassum"}]
 classifiers = ["License :: OSI Approved :: MIT License", "Programming Language :: Python :: 3"]
 
 [tool.setuptools.packages.find]
