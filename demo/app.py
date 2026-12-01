@@ -57,6 +57,7 @@ with st.sidebar:
     run_btn = st.button("Run scenario", type="primary", width="stretch")
 
 tab_sim, tab_dash = st.tabs(["Simulation", "Results dashboard"])
+st.sidebar.caption("© 2026 Odinpie · MIT License")
 
 # ------------------------------------------------------------------ simulation
 with tab_sim:

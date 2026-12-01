@@ -91,3 +91,7 @@ An agent-side tracker remembers vehicles it has seen, keeps extrapolating them w
 * Occlusion is modelled as dropout/line-of-sight on a kinematic observation vector, not as rendered sensor data.
 * Ensembles of independent PPO seeds disagree for optimisation reasons too; RQ1/RQ2 exist precisely to test whether the disagreement means anything.
 * Runs from the `quick` config are pipeline checks. Report only `default`-scale results, with several independent ensembles.
+
+## Author and license
+
+Copyright (c) 2026 Odinpie. Released under the MIT License (see `LICENSE`); the copyright notice must be kept in copies and substantial portions of the code. If you use this work, please cite it using `CITATION.cff`.
