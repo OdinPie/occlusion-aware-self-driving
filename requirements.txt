@@ -1,0 +1,15 @@
+# Python 3.10+
+numpy
+pandas
+scikit-learn
+matplotlib
+pyyaml
+gymnasium
+highway-env
+stable-baselines3
+sb3-contrib
+torch           
+streamlit>=1.50
+pillow
+pygame
+pytest
