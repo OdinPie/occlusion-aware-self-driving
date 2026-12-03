@@ -17,10 +17,10 @@ Training is the slow step: `configs/quick.yaml` takes a few hours on one CPU cor
 ```bash
 python -m uadrive.cli train          --config configs/default.yaml --jobs 4
 python -m uadrive.cli collect        --config configs/default.yaml   # signals + ground-truth failure labels
-python -m uadrive.cli validity       --config configs/default.yaml   # RQ1, RQ2
-python -m uadrive.cli intervene      --config configs/default.yaml   # RQ3
-python -m uadrive.cli reducible      --config configs/default.yaml   # RQ4
-python -m uadrive.cli belief         --config configs/default.yaml   # RQ5: belief-based braking vs shields
+python -m uadrive.cli validity       --config configs/default.yaml    
+python -m uadrive.cli intervene      --config configs/default.yaml   
+python -m uadrive.cli reducible      --config configs/default.yaml   
+python -m uadrive.cli belief         --config configs/default.yaml    belief-based braking vs shields
 python -m uadrive.cli report         --config configs/default.yaml   # results/default/REPORT.md
 # supervised risk-ensemble comparison (needs train + collect first)
 python -m uadrive.cli risk-collect   --config configs/default.yaml
@@ -50,7 +50,7 @@ src/uadrive/
   agents/           ensemble.py (numpy inference), uncertainty.py (MI / aleatoric / variance), rules.py (tiers, pessimism, shields, baselines), belief.py (lost-vehicle tracker + belief-based braking)
   training/         train.py (PPO members, full-obs reference, LSTM baseline)
   evaluation/       rollout.py (episodes + failure labels), collect.py (validity data)
-  analysis/         validity.py (RQ1/2), intervention.py (RQ3), reducible.py (RQ4), belief.py (RQ5), risk_model.py (supervised risk ensemble), report.py, plots.py
+  analysis/         validity.py , intervention.py , reducible.py , belief.py , risk_model.py (supervised risk ensemble), report.py, plots.py
   demo_support.py   agents, rendering and rollouts for the demo
   cli.py            stage runner
 demo/               Streamlit app (interactive scenario controls + results dashboard)
@@ -89,7 +89,7 @@ An agent-side tracker remembers vehicles it has seen, keeps extrapolating them w
 
 * Traffic is highway-env's IDM/MOBIL model: conclusions concern decision-making under uncertainty in simulation, not real-world AV safety.
 * Occlusion is modelled as dropout/line-of-sight on a kinematic observation vector, not as rendered sensor data.
-* Ensembles of independent PPO seeds disagree for optimisation reasons too; RQ1/RQ2 exist precisely to test whether the disagreement means anything.
+* Ensembles of independent PPO seeds disagree for optimisation reasons too
 * Runs from the `quick` config are pipeline checks. Report only `default`-scale results, with several independent ensembles.
 
 ## Author and license
